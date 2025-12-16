@@ -101,11 +101,15 @@ ML Heuristic Method → Nearest‑Neighbor‑Interchange (NNI) A fast local opti
 Initial Tree for ML → Make initial tree automatically (Default - NJ/MP) MEGA will generate a starting tree using Neighbor‑Joining or Maximum Parsimony. This is standard and reliable.
 
 Branch Swap Filter → None No restrictions on tree topology changes during optimization. This allows full exploration of possible trees.
+
+
 <img width="531" height="677" alt="ALIGNMENT" src="https://github.com/user-attachments/assets/fc954747-3aea-4ca5-b893-3a7bca718287" />
 
-![alt](url)
+
 
 <img width="588" height="571" alt="PHYLOGENETIC TREE" src="https://github.com/user-attachments/assets/e4d680d7-1b6a-4727-ac24-e229ee7fed53" />
+
+
 1. Bootstrap Support Values
 Numbers like 68–76, 85–91, 92–96, etc. are bootstrap percentages.
 
