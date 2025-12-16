@@ -105,3 +105,55 @@ Branch Swap Filter → None No restrictions on tree topology changes during opti
 
 ![alt](url)
 
+<img width="588" height="571" alt="PHYLOGENETIC TREE" src="https://github.com/user-attachments/assets/e4d680d7-1b6a-4727-ac24-e229ee7fed53" />
+1. Bootstrap Support Values
+Numbers like 68–76, 85–91, 92–96, etc. are bootstrap percentages.
+
+Bootstrapping is a statistical resampling method used to test the reliability of each branch (clade) in the tree.
+
+Interpretation of bootstrap ranges:
+
+>90% → Very strong support (clade is highly reliable).
+
+70–89% → Moderate to strong support (clade is likely correct).
+
+50–69% → Weak support (clade may be unstable).
+
+<50% → Poor support (branch is not statistically reliable).
+
+So, for example:
+
+Homo sapiens (68–76) → The human branch has moderate support.
+
+Pan paniscus (85–91) → Bonobo branch is strongly supported.
+
+Macaca fascicularis (92–96) → Crab‑eating macaque branch is very strongly supported.
+
+Camelus dromedarius (98–100) → Dromedary camel branch is almost perfectly supported.
+
+2. Branch Lengths and Scale Bar
+The value 0.050 at the bottom is the scale bar for branch lengths.
+
+Branch length represents the number of substitutions per site (genetic distance).
+
+A branch length of 0.05 means 5 substitutions per 100 amino acids on average.
+
+Longer branches = more evolutionary divergence. Shorter branches = closer similarity.
+
+3. Species Relationships
+Primates (Homo sapiens, Pan paniscus, Gorilla gorilla, Macaca species) cluster together with moderate to strong bootstrap support, reflecting their close evolutionary relationship.
+
+Ungulates (Bos taurus, Ovis aries, Sus scrofa, Camelus dromedarius, Lama guanicoe) form another cluster, with high bootstrap values (92–100), showing strong confidence in their grouping.
+
+Carnivores (Panthera pardus orientalis) and other mammals like Ailuropoda melanoleuca (giant panda) branch separately, consistent with their distinct evolutionary lineages.
+
+Xenarthrans (Dasypus novemcinctus, Bradypus tridactylus) and Afrotherians (Procavia capensis, Echinops telfairi) show longer branches, indicating greater divergence from primates and ungulates.
+
+🔹 Summary of Interpretation
+Bootstrap values confirm which clades are statistically reliable. Most mammalian groups show strong support (>85%), meaning the tree topology is trustworthy.
+
+Branch lengths (scale bar 0.050) indicate evolutionary distances. Closely related species (e.g., humans and bonobos) have short branches, while distant species (e.g., armadillo vs. primates) have longer branches.
+
+The tree reflects expected mammalian evolutionary relationships: primates cluster together, ungulates cluster together, and more divergent lineages (sloths, armadillos, hedgehogs) branch further away.
+
+Phylogenetic analysis of 24 mammalian hemoglobin β‑subunit sequences revealed well‑supported clades, with bootstrap values ranging from 68–100. Primates formed a distinct cluster with moderate to strong support (68–96), ungulates showed very strong support (92–100), and divergent lineages such as xenarthrans and afrotherians exhibited longer branch lengths, consistent with greater evolutionary distance. The scale bar (0.050) indicates approximately five amino acid substitutions per 100 residues, reflecting the molecular divergence among species.
